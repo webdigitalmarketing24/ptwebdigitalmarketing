@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PT WEBDIGITAL MARKETING | Jasa Digital Marketing & Web Development</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
         tailwind.config = {
@@ -14,7 +14,14 @@
                 extend: {
                     fontFamily: { sans: ['Inter', 'sans-serif'] },
                     colors: {
-                        brand: { 50: '#eff6ff', 100: '#dbeafe', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a' }
+                        brand: { 
+                            50: '#eff6ff', 
+                            100: '#dbeafe', 
+                            500: '#3b82f6', 
+                            600: '#1e40af', 
+                            700: '#1d358a', 
+                            900: '#0b192c' 
+                        }
                     }
                 }
             }
@@ -22,65 +29,220 @@
     </script>
     <style>
         body { font-family: 'Inter', sans-serif; }
+        .hero-curve {
+            border-bottom-left-radius: 50% 30px;
+            border-bottom-right-radius: 50% 30px;
+        }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100 antialiased transition-colors duration-300">
 
-    <!-- Header -->
-    <header class="fixed w-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-sm z-50 border-b border-gray-100 dark:border-gray-800" id="navbar">
+    <div class="bg-[#0b192c] text-gray-300 text-xs py-2 px-4 border-b border-gray-800 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center"><i class="fa-solid fa-phone text-blue-400 mr-2"></i> 0855-1236-277</span>
+                <span class="flex items-center"><i class="fa-solid fa-envelope text-blue-400 mr-2"></i> adminwebdigitalmarketing@gmail.com</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="https://www.instagram.com/ptwebdigitalmarketing/" target="_blank" class="hover:text-blue-400 transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/ptwebdigitalmarketing/" target="_blank" class="hover:text-blue-400 transition" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://ptwebdigitalmarketing.taplink.bio" target="_blank" class="hover:text-blue-400 transition" aria-label="Taplink"><i class="fa-solid fa-link"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="sticky top-0 bg-[#0b192c]/95 backdrop-blur-md shadow-lg z-50 border-b border-blue-900/40 text-white" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <a href="#" class="text-2xl font-bold text-brand-700 dark:text-brand-500 tracking-tighter"><i class="fa-solid fa-chart-line mr-2"></i>WEBDIGITAL</a>
-                <nav class="hidden lg:flex space-x-6">
-                    <a href="#home" class="hover:text-brand-600" data-i18n="nav_home">Beranda</a>
-                    <a href="#profile" class="hover:text-brand-600" data-i18n="nav_profile">Profil</a>
-                    <a href="#services" class="hover:text-brand-600" data-i18n="nav_services">Layanan</a>
-                    <a href="#testimonials" class="hover:text-brand-600" data-i18n="nav_testi">Testimoni</a>
-                    <a href="#contact" class="hover:text-brand-600" data-i18n="nav_contact">Kontak</a>
+                <a href="#home" class="flex items-center space-x-3">
+                    <img src="https://i.ibb.co.com/4g6Hq5Q/ChatGPT-Image-8-Mei-2026-13-46-42-removebg-preview.png" alt="PT WEBDIGITAL MARKETING Logo" class="h-10 sm:h-12 w-auto object-contain" onerror="this.src='https://placehold.co/150x50/1e3a8a/ffffff?text=WDM'">
+                </a>
+                <nav class="hidden lg:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="hover:text-blue-400 transition" data-i18n="nav_home">BERANDA</a>
+                    <a href="#profile" class="hover:text-blue-400 transition" data-i18n="nav_profile">TENTANG KAMI</a>
+                    <a href="#services" class="hover:text-blue-400 transition" data-i18n="nav_services">LAYANAN</a>
+                    <a href="#ebooks" class="hover:text-blue-400 transition" data-i18n="nav_ebooks">PORTOFOLIO</a>
+                    <a href="#testimonials" class="hover:text-blue-400 transition" data-i18n="nav_testi">TESTIMONI</a>
+                    <a href="#contact" class="hover:text-blue-400 transition" data-i18n="nav_contact">KONTAK</a>
                 </nav>
                 <div class="flex items-center space-x-4">
-                    <select id="lang-select" class="bg-transparent text-sm focus:outline-none cursor-pointer">
+                    <select id="lang-select" class="bg-gray-800 text-white text-xs font-medium focus:outline-none cursor-pointer p-1.5 rounded border border-gray-700">
                         <option value="id">🇮🇩 ID</option>
                         <option value="en">🇬🇧 EN</option>
                         <option value="jv">ꦗꦮ JV</option>
                     </select>
-                    <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800"><i class="fa-solid fa-circle-half-stroke"></i></button>
-                    <a href="#contact" class="hidden lg:block bg-brand-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-brand-700" data-i18n="nav_cta">Mulai Sekarang</a>
+                    <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-800 transition-colors"><i class="fa-solid fa-circle-half-stroke"></i></button>
+                    <a href="#contact" class="hidden sm:inline-block bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition shadow-lg shadow-blue-600/30" data-i18n="nav_cta">Hubungi Kami</a>
                 </div>
             </div>
         </div>
     </header>
 
-    <main class="pt-24">
-        <!-- Hero Section -->
-        <section id="home" class="py-20 text-center px-4">
-            <h1 class="text-4xl lg:text-6xl font-bold mb-6"><span data-i18n="hero_title_1">Tingkatkan Kehadiran</span> <span class="text-brand-600" data-i18n="hero_title_2">Bisnis Anda</span></h1>
-            <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mb-10" data-i18n="hero_desc">Kami membantu merek tumbuh secara online dengan strategi cerdas, pembuatan website profesional, dan kampanye berdampak.</p>
-            <a href="#services" class="bg-brand-600 text-white px-8 py-4 rounded-full font-bold hover:bg-brand-700 transition" data-i18n="hero_btn_1">Lihat Layanan Kami</a>
+    <main>
+        <section id="home" class="relative bg-[#0b192c] text-white pt-16 pb-32 px-4 overflow-hidden">
+            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px]"></div>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        <span data-i18n="hero_title_1">SOLUSI DIGITAL UNTUK</span><br>
+                        <span class="text-blue-500" data-i18n="hero_title_2">BISNIS ANDA</span>
+                    </h1>
+                    <p class="text-gray-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed" data-i18n="hero_desc">
+                        kami membantu anda membangun website profesional, meningkatkan branding, dan mengembangkan bisnis di era digital.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#services" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold text-sm tracking-wide transition shadow-lg shadow-blue-600/30 flex items-center justify-center space-x-2">
+                            <span data-i18n="hero_btn_1">OUR SERVICES</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <a href="#contact" class="border border-gray-600 hover:border-blue-400 hover:bg-white/5 text-white px-8 py-4 rounded-xl font-bold text-sm tracking-wide transition flex items-center justify-center space-x-2">
+                            <span data-i18n="hero_btn_2">HUBUNGI KAMI</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Device Mockups -->
+                <div class="lg:col-span-6 flex justify-center items-center relative mt-6 lg:mt-0">
+                    <div class="relative w-full max-w-lg flex items-center justify-center">
+                        <div class="w-11/12 bg-gray-800 rounded-t-xl p-2 pb-0 shadow-2xl border border-gray-700 relative z-10">
+                            <div class="bg-white rounded-t-md overflow-hidden aspect-[16/10] relative flex flex-col">
+                                <div class="bg-gray-100 p-1 flex items-center space-x-1 border-b">
+                                    <div class="w-2 h-2 rounded-full bg-red-400"></div>
+                                    <div class="w-2 h-2 rounded-full bg-yellow-400"></div>
+                                    <div class="w-2 h-2 rounded-full bg-green-400"></div>
+                                    <div class="mx-auto bg-white px-4 py-0.5 rounded text-[8px] text-gray-500 font-mono">webdigitalmarketing.my.id</div>
+                                </div>
+                                <div class="p-3 bg-blue-950 text-white flex-1 flex flex-col justify-center items-center text-center">
+                                    <h4 class="text-xs font-bold text-blue-400">WEBSITE PROFESIONAL</h4>
+                                    <p class="text-[9px] text-gray-300 mt-1">Solusi Modern Bisnis Anda</p>
+                                    <div class="mt-2 bg-blue-600 text-[8px] px-2 py-1 rounded font-bold">Jelajahi</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full bg-gray-700 h-3 rounded-b-xl shadow-xl absolute -bottom-3 z-10"></div>
+                        <div class="absolute -right-4 bottom-[-20px] w-1/3 bg-gray-900 rounded-[24px] p-1.5 shadow-2xl border-2 border-gray-700 z-20">
+                            <div class="bg-white rounded-[20px] overflow-hidden aspect-[9/19] flex flex-col">
+                                <div class="bg-gray-900 h-3 w-20 mx-auto rounded-b-md"></div>
+                                <div class="p-2 bg-blue-900 text-white flex-1 flex flex-col justify-center items-center text-center">
+                                    <i class="fa-solid fa-mobile-screen text-blue-400 text-xl mb-1"></i>
+                                    <p class="text-[8px] font-bold">Responsive Mobile</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <!-- Profile Section -->
-        <section id="profile" class="py-20 bg-white dark:bg-gray-800">
-            <div class="max-w-5xl mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-12" data-i18n="prof_title">Profil Perusahaan</h2>
-                
-                <div class="space-y-6">
-                    <div class="p-8 bg-gray-50 dark:bg-gray-700 rounded-3xl border border-gray-100 dark:border-gray-600 shadow-sm">
-                        <h3 class="text-2xl font-bold text-brand-600 mb-4" data-i18n="prof_t_1">1. Tentang Perusahaan</h3>
-                        <p class="text-gray-600 dark:text-gray-300 leading-relaxed" data-i18n="prof_d_1">PT WEB DIGITAL MARKETING ADALAH PERUSAHAAN YANG BERGERAK DI BIDANG TEKNOLOGI DIGITAL DAN PEMASARAN ONLINE YANG BERFOKUS PADA PENGEMBANGAN WEBSITE, STRATEGI PEMASARAN DIGITAL, SERTA SOLUSI BRANDING MODERN UNTUK MEMBANTU BISNIS BERKEMBANG DI ERA DIGITAL.</p>
+        <section id="services" class="py-20 bg-gray-50 dark:bg-gray-900 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-extrabold text-center mb-16 uppercase tracking-wider text-gray-900 dark:text-white" data-i18n="serv_title">
+                    LAYANAN KAMI
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-md border border-gray-100 dark:border-gray-700 text-center hover:shadow-xl transition group">
+                        <div class="w-16 h-16 bg-blue-50 dark:bg-blue-900/40 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:bg-blue-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3 text-gray-900 dark:text-white" data-i18n="serv_1_t">Pembuatan Website</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-xs leading-relaxed" data-i18n="serv_1_d">kami membuat website profesional, responsif, dan sesuai kebutuhan bisnis anda.</p>
                     </div>
 
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div class="p-8 bg-gray-50 dark:bg-gray-700 rounded-3xl border border-gray-100 dark:border-gray-600">
-                            <h3 class="text-xl font-bold text-brand-600 mb-4" data-i18n="prof_t_2">2. Visi</h3>
-                            <p class="text-gray-600 dark:text-gray-300" data-i18n="prof_d_2">MENJADI PERUSAHAAN DIGITAL MARKETING TERPERCAYA DAN TERDEPAN DI INDONESIA DALAM MEMBERIKAN SOLUSI PEMASARAN BERBASIS TEKNOLOGI.</p>
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-md border border-gray-100 dark:border-gray-700 text-center hover:shadow-xl transition group">
+                        <div class="w-16 h-16 bg-blue-50 dark:bg-blue-900/40 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:bg-blue-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-chart-line"></i>
                         </div>
-                        <div class="p-8 bg-gray-50 dark:bg-gray-700 rounded-3xl border border-gray-100 dark:border-gray-600">
-                            <h3 class="text-xl font-bold text-brand-600 mb-4" data-i18n="prof_t_3">3. Misi</h3>
-                            <ul class="text-gray-600 dark:text-gray-300 list-disc pl-5 space-y-1" data-i18n="prof_d_3">
-                                <li>Memberikan layanan digital marketing yang efektif dan terukur</li>
-                                <li>Membantu klien meningkatkan brand awareness dan penjualan</li>
-                                <li>Mengembangkan teknologi web yang modern dan responsif</li>
+                        <h3 class="text-lg font-bold mb-3 text-gray-900 dark:text-white" data-i18n="serv_2_t">SEO Website</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-xs leading-relaxed" data-i18n="serv_2_d">tingkatkan peringkat website anda di google dan dapatkan lebih banyak pengunjung.</p>
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-md border border-gray-100 dark:border-gray-700 text-center hover:shadow-xl transition group">
+                        <div class="w-16 h-16 bg-blue-50 dark:bg-blue-900/40 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:bg-blue-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3 text-gray-900 dark:text-white" data-i18n="serv_3_t">Digital Marketing</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-xs leading-relaxed" data-i18n="serv_3_d">promosi bisnis anda lebih luas melalui strategi digital marketing yang efektif.</p>
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-md border border-gray-100 dark:border-gray-700 text-center hover:shadow-xl transition group">
+                        <div class="w-16 h-16 bg-blue-50 dark:bg-blue-900/40 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:bg-blue-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3 text-gray-900 dark:text-white" data-i18n="serv_4_t">Konten & Desain</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-xs leading-relaxed" data-i18n="serv_4_d">menyediakan layanan desain grafis dan konten berkualitas untuk mendukung branding anda.</p>
+                    </div>
+                </div>
+
+                <!-- Extended Partner Links -->
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <a href="https://www.jasakelolamedsos.web.id/" target="_blank" class="p-6 bg-blue-900 text-white rounded-xl shadow hover:bg-blue-800 transition flex items-center space-x-4">
+                        <div class="text-3xl"><i class="fa-solid fa-share-nodes"></i></div>
+                        <div>
+                            <h4 class="font-bold text-sm">Jasa Kelola Medsos</h4>
+                            <p class="text-xs text-blue-200">manajemen medsos profesional</p>
+                        </div>
+                    </a>
+                    <a href="https://www.ceritakitapublisher.my.id/" target="_blank" class="p-6 bg-blue-900 text-white rounded-xl shadow hover:bg-blue-800 transition flex items-center space-x-4">
+                        <div class="text-3xl"><i class="fa-solid fa-book-open"></i></div>
+                        <div>
+                            <h4 class="font-bold text-sm">Cerita Kita Publisher</h4>
+                            <p class="text-xs text-blue-200">penerbitan buku profesional</p>
+                        </div>
+                    </a>
+                    <a href="https://www.mediadesaonlininfo.web.id/" target="_blank" class="p-6 bg-blue-900 text-white rounded-xl shadow hover:bg-blue-800 transition flex items-center space-x-4">
+                        <div class="text-3xl"><i class="fa-solid fa-globe"></i></div>
+                        <div>
+                            <h4 class="font-bold text-sm">Media Desa Online</h4>
+                            <p class="text-xs text-blue-200">solusi portal informasi desa</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#0b192c] text-white py-12 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-800">
+                <div class="pt-4 md:pt-0 flex flex-col items-center">
+                    <i class="fa-solid fa-face-smile text-3xl text-blue-400 mb-2"></i>
+                    <div class="text-3xl font-extrabold">100+</div>
+                    <div class="text-xs text-gray-400 uppercase mt-1" data-i18n="stat_1">Klien Puas</div>
+                </div>
+                <div class="pt-4 md:pt-0 flex flex-col items-center">
+                    <i class="fa-solid fa-laptop text-3xl text-blue-400 mb-2"></i>
+                    <div class="text-3xl font-extrabold">150+</div>
+                    <div class="text-xs text-gray-400 uppercase mt-1" data-i18n="stat_2">Website Selesai</div>
+                </div>
+                <div class="pt-4 md:pt-0 flex flex-col items-center">
+                    <i class="fa-solid fa-trophy text-3xl text-blue-400 mb-2"></i>
+                    <div class="text-3xl font-extrabold">5+</div>
+                    <div class="text-xs text-gray-400 uppercase mt-1" data-i18n="stat_3">Tahun Pengalaman</div>
+                </div>
+                <div class="pt-4 md:pt-0 flex flex-col items-center">
+                    <i class="fa-solid fa-headset text-3xl text-blue-400 mb-2"></i>
+                    <div class="text-3xl font-extrabold">24/7</div>
+                    <div class="text-xs text-gray-400 uppercase mt-1" data-i18n="stat_4">Support</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="profile" class="py-20 bg-white dark:bg-gray-800 border-y border-gray-200 dark:border-gray-700">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="text-3xl font-extrabold text-center mb-12 uppercase" data-i18n="prof_title">Profil Perusahaan</h2>
+                <div class="space-y-6 text-gray-600 dark:text-gray-300">
+                    <div class="p-8 bg-gray-50 dark:bg-gray-700 rounded-3xl border">
+                        <h3 class="text-xl font-bold text-blue-600 dark:text-blue-400 mb-3" data-i18n="prof_t_1">1. tentang perusahaan</h3>
+                        <p class="leading-relaxed text-sm" data-i18n="prof_d_1">pt web digital marketing adalah perusahaan yang bergerak di bidang teknologi digital dan pemasaran online yang berfokus pada pengembangan website, strategi pemasaran digital, serta solusi branding modern untuk membantu bisnis berkembang di era digital.</p>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-3xl border">
+                            <h3 class="text-lg font-bold text-blue-600 dark:text-blue-400 mb-2" data-i18n="prof_t_2">2. visi</h3>
+                            <p class="text-sm" data-i18n="prof_d_2">menjadi perusahaan digital marketing terpercaya dan terdepan di indonesia dalam memberikan solusi pemasaran berbasis teknologi.</p>
+                        </div>
+                        <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-3xl border">
+                            <h3 class="text-lg font-bold text-blue-600 dark:text-blue-400 mb-2" data-i18n="prof_t_3">3. misi</h3>
+                            <ul class="list-disc pl-5 space-y-1 text-sm" data-i18n="prof_d_3">
+                                <li>memberikan layanan digital marketing yang efektif dan terukur.</li>
+                                <li>membantu klien meningkatkan brand awareness dan penjualan.</li>
+                                <li>mengembangkan teknologi web yang modern dan responsif.</li>
                             </ul>
                         </div>
                     </div>
@@ -88,119 +250,179 @@
             </div>
         </section>
 
-        <!-- Services Section -->
-        <section id="services" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <section id="ebooks" class="py-20 bg-gray-50 dark:bg-gray-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-3xl font-bold text-center mb-16" data-i18n="serv_title">Layanan Utama Kami</h2>
+                <h2 class="text-3xl font-extrabold text-center mb-4 uppercase" data-i18n="ebook_title">Portofolio Ebook & Panduan</h2>
+                <p class="text-center text-gray-600 dark:text-gray-400 mb-16 text-sm max-w-xl mx-auto" data-i18n="ebook_subtitle">panduan praktis dan profesional untuk menguasai dunia digital dari nol hingga sukses.</p>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Link 1 -->
-                    <a href="https://www.jasakelolamedsos.web.id/" target="_blank" class="block p-8 bg-white dark:bg-gray-800 rounded-3xl border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-xl transition-all hover:scale-105">
-                        <div class="w-12 h-12 bg-brand-100 dark:bg-brand-900 text-brand-600 rounded-2xl flex items-center justify-center mb-6 text-xl"><i class="fa-solid fa-share-nodes"></i></div>
-                        <h3 class="text-xl font-bold mb-3" data-i18n="serv_1_t">Jasa Kelola Medsos</h3>
-                        <p class="text-gray-600 dark:text-gray-300" data-i18n="serv_1_d">Profesional management untuk platform media sosial bisnis Anda agar lebih menarik dan interaktif.</p>
-                    </a>
-                    <!-- Link 2 -->
-                    <a href="https://www.ceritakitapublisher.my.id/" target="_blank" class="block p-8 bg-white dark:bg-gray-800 rounded-3xl border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-xl transition-all hover:scale-105">
-                        <div class="w-12 h-12 bg-brand-100 dark:bg-brand-900 text-brand-600 rounded-2xl flex items-center justify-center mb-6 text-xl"><i class="fa-solid fa-book"></i></div>
-                        <h3 class="text-xl font-bold mb-3" data-i18n="serv_2_t">Cerita Kita Publisher</h3>
-                        <p class="text-gray-600 dark:text-gray-300" data-i18n="serv_2_d">Layanan penerbitan buku profesional, baik manual maupun digital, untuk mendokumentasikan karya Anda.</p>
-                    </a>
-                    <!-- Link 3 -->
-                    <a href="https://www.mediadesaonlininfo.web.id/" target="_blank" class="block p-8 bg-white dark:bg-gray-800 rounded-3xl border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-xl transition-all hover:scale-105">
-                        <div class="w-12 h-12 bg-brand-100 dark:bg-brand-900 text-brand-600 rounded-2xl flex items-center justify-center mb-6 text-xl"><i class="fa-solid fa-globe"></i></div>
-                        <h3 class="text-xl font-bold mb-3" data-i18n="serv_3_t">Media Desa Online</h3>
-                        <p class="text-gray-600 dark:text-gray-300" data-i18n="serv_3_d">Solusi platform digital modern untuk kebutuhan informasi dan sistem layanan desa secara online.</p>
-                    </a>
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 border shadow-sm">
+                        <div class="overflow-hidden rounded-xl mb-4 bg-gray-900 h-64 flex items-center justify-center">
+                            <img src="https://i.ibb.co.com/4R7L9s9/1.png" alt="Panduan Blogger" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x600/1e3a8a/ffffff?text=Blogger+Guide'">
+                        </div>
+                        <h3 class="font-bold text-base mb-2" data-i18n="eb1_title">panduan lengkap membuat website pakai blogger</h3>
+                        <p class="text-xs text-gray-500" data-i18n="eb1_desc">untuk pemula, praktis, step by step sampai berdomain.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 border shadow-sm">
+                        <div class="overflow-hidden rounded-xl mb-4 bg-gray-900 h-64 flex items-center justify-center">
+                            <img src="https://i.ibb.co.com/zV8V7S5/ChatGPT-Image-24-Mei-2026-14-00-08-Salin-1.jpg" alt="Toko Online Blogspot" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x600/1e3a8a/ffffff?text=Online+Store'">
+                        </div>
+                        <h3 class="font-bold text-base mb-2" data-i18n="eb2_title">cara membuat toko online di blogspot</h3>
+                        <p class="text-xs text-gray-500" data-i18n="eb2_desc">dari nol hingga siap jualan dengan desain modern.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 border shadow-sm">
+                        <div class="overflow-hidden rounded-xl mb-4 bg-gray-900 h-64 flex items-center justify-center">
+                            <img src="https://i.ibb.co.com/6R3k553/ChatGPT-Image-5-Jun-2026-19-42-49.png" alt="Konten Kreator" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x600/1e3a8a/ffffff?text=Creator+Guide'">
+                        </div>
+                        <h3 class="font-bold text-base mb-2" data-i18n="eb3_title">buku panduan konten kreator untuk pemula</h3>
+                        <p class="text-xs text-gray-500" data-i18n="eb3_desc">tips ngonten, dapatkan cuan, dari 0 sampai sukses.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Testimonials -->
-        <section id="testimonials" class="py-20">
+        <section id="testimonials" class="py-20 bg-white dark:bg-gray-800">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-3xl font-bold text-center mb-16" data-i18n="testi_title">Apa Kata Klien Kami</h2>
+                <h2 class="text-3xl font-extrabold text-center mb-16 uppercase text-gray-900 dark:text-white" data-i18n="testi_title">Apa Kata Klien Kami</h2>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <script>
-                        const testimonials = [
-                            {name: "Budi Santoso", role: "UMKM Lokal", text: "Pengerjaan website sangat cepat dan sangat profesional!"},
-                            {name: "Siti Aminah", role: "Toko Online", text: "SEO-nya mantap, trafik naik drastis setelah dibantu Webdigital."},
-                            {name: "Andi Wijaya", role: "Startup Founder", text: "Layanan responsif dan sangat membantu untuk bisnis baru kami."},
-                            {name: "PT Maju Jaya", role: "Perusahaan", text: "Desain web modern dan elegan sesuai dengan visi perusahaan."},
-                            {name: "Restu Ibu Cafe", role: "Kuliner", text: "Marketing digital terukur dan hasilnya sangat nyata."},
-                            {name: "Dwi Haryanto", role: "Bisnis Jasa", text: "Harga kompetitif, kualitas jempolan. Sangat puas!"},
-                            {name: "Fashion Store", role: "Retail", text: "Sangat puas dengan manajemen konten media sosialnya."},
-                            {name: "Klinik Sehat", role: "Kesehatan", text: "Website sangat responsif dan mudah digunakan di HP."},
-                            {name: "Tech Solutions", role: "IT", text: "Komunikasi dengan tim sangat mudah dan solutif."},
-                            {name: "Event Organizer", role: "EO", text: "Rekomendasi terbaik untuk agensi digital di Yogyakarta."}
-                        ];
-                        document.write(testimonials.map(t => `
-                            <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl border border-gray-100 dark:border-gray-700 shadow-sm">
-                                <div class="flex text-yellow-400 mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="text-gray-600 dark:text-gray-300 mb-6 italic">"${t.text}"</p>
-                                <h4 class="font-bold text-gray-900 dark:text-white">${t.name}</h4>
-                                <span class="text-sm text-brand-600">${t.role}</span>
-                            </div>
-                        `).join(''));
-                    </script>
+                    <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-2xl border shadow-sm">
+                        <div class="flex items-center space-x-1 text-yellow-400 mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-xs text-gray-600 dark:text-gray-300 italic mb-4">"pembuatan website company profile di sini sangat cepat dan hasilnya profesional banget. omset bisnis kami naik drastis!"</p>
+                        <h4 class="font-bold text-sm">Bpk. Haryanto</h4>
+                        <span class="text-[10px] text-gray-500">Owner Toko Mebel Jaya</span>
+                    </div>
+                    <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-2xl border shadow-sm">
+                        <div class="flex items-center space-x-1 text-yellow-400 mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-xs text-gray-600 dark:text-gray-300 italic mb-4">"layanan seo websitenya mantap! sekarang toko online saya gampang nongol di halaman pertama google."</p>
+                        <h4 class="font-bold text-sm">Ibu Siti Aminah</h4>
+                        <span class="text-[10px] text-gray-500">Pengusaha Kuliner Jogja</span>
+                    </div>
+                    <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-2xl border shadow-sm">
+                        <div class="flex items-center space-x-1 text-yellow-400 mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-xs text-gray-600 dark:text-gray-300 italic mb-4">"ebook panduan buat toko online dan bloggernya sangat mudah dipahami bahkan untuk pemula seperti saya."</p>
+                        <h4 class="font-bold text-sm">Rian Pratama</h4>
+                        <span class="text-[10px] text-gray-500">Content Creator Pemula</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="py-20 bg-gray-50 dark:bg-gray-900">
-            <div class="max-w-4xl mx-auto px-4 bg-white dark:bg-gray-800 p-10 rounded-3xl shadow-lg border border-gray-100 dark:border-gray-700">
-                <h2 class="text-3xl font-bold mb-8" data-i18n="contact_title">Hubungi Kami</h2>
-                <div class="space-y-4 text-gray-600 dark:text-gray-300">
-                    <p><i class="fa-solid fa-location-dot mr-3 text-brand-600"></i> Jl. Kaliurang KM 10 RT 03 RW 12, Gentan, Sinduharjo, Ngaglik, Sleman, Yogyakarta</p>
-                    <p><i class="fa-brands fa-whatsapp mr-3 text-brand-600"></i> 08551236277</p>
-                    <p><i class="fa-solid fa-envelope mr-3 text-brand-600"></i> adminwebdigitalmarketing@gmail.com</p>
-                    <p><i class="fa-solid fa-link mr-3 text-brand-600"></i> <a href="https://ptwebdigitalmarketing.taplink.bio" target="_blank" class="text-brand-600 underline">ptwebdigitalmarketing.taplink.bio</a></p>
+        <section id="contact" class="py-20 bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700">
+            <div class="max-w-4xl mx-auto px-4 bg-white dark:bg-gray-800 p-8 sm:p-12 rounded-3xl shadow border">
+                <h2 class="text-3xl font-extrabold mb-8 text-center uppercase" data-i18n="contact_title">Hubungi Kami</h2>
+                <div class="space-y-6 text-gray-600 dark:text-gray-200 text-sm">
+                    <p class="flex items-start"><i class="fa-solid fa-location-dot mt-1 mr-3 text-blue-600 text-lg"></i> <span>jalan kaliurang km 10 rt 03 rw 12, dusun gentan, kalurahan sinduharjo, kapanewon ngaglik, kabupaten sleman, daerah istimewa yogyakarta</span></p>
+                    <p class="flex items-center"><i class="fa-brands fa-whatsapp mr-3 text-blue-600 text-lg"></i> <span class="font-bold">08551236277</span></p>
+                    <p class="flex items-center"><i class="fa-solid fa-envelope mr-3 text-blue-600 text-lg"></i> <span>adminwebdigitalmarketing@gmail.com</span></p>
+                    <p class="flex items-center"><i class="fa-solid fa-link mr-3 text-blue-600 text-lg"></i> <a href="https://ptwebdigitalmarketing.taplink.bio" target="_blank" class="text-blue-600 dark:text-blue-400 underline">ptwebdigitalmarketing.taplink.bio</a></p>
+                    <div class="flex items-center space-x-4 pt-2">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Sosial Media:</span>
+                        <a href="https://www.instagram.com/ptwebdigitalmarketing/" target="_blank" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center space-x-1"><i class="fa-brands fa-instagram"></i> <span>Instagram</span></a>
+                        <a href="https://www.facebook.com/ptwebdigitalmarketing/" target="_blank" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center space-x-1"><i class="fa-brands fa-facebook"></i> <span>Facebook</span></a>
+                    </div>
+                    
+                    <!-- Direct WhatsApp Button -->
+                    <div class="pt-6 text-center">
+                        <a href="https://wa.me/628551236277?text=Halo%20PT%20Webdigital%20Marketing,%20saya%20ingin%20konsultasi%20mengenai%20layanan%20Anda." target="_blank" class="inline-flex items-center justify-center space-x-3 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-bold text-sm tracking-wide transition shadow-xl shadow-green-600/30 transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span data-i18n="wa_direct_btn">HUBUNGI KAMI LANGSUNG VIA WHATSAPP</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="py-10 text-center bg-gray-900 text-white">
-        <p>&copy; 2026 PT Webdigital Marketing. <span data-i18n="footer_copy">Hak Cipta Dilindungi.</span></p>
+    <footer class="py-8 text-center bg-[#0b192c] text-white text-xs border-t border-gray-800">
+        <div class="flex justify-center space-x-6 mb-4">
+            <a href="https://www.instagram.com/ptwebdigitalmarketing/" target="_blank" class="text-gray-300 hover:text-blue-400 transition text-base"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/ptwebdigitalmarketing/" target="_blank" class="text-gray-300 hover:text-blue-400 transition text-base"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://ptwebdigitalmarketing.taplink.bio" target="_blank" class="text-gray-300 hover:text-blue-400 transition text-base"><i class="fa-solid fa-link"></i></a>
+        </div>
+        <p>&copy; 2026 PT Webdigital Marketing. <span data-i18n="footer_copy">hak cipta dilindungi.</span></p>
     </footer>
+
+    <div class="fixed bottom-6 right-6 z-50">
+        <button id="ai-toggle-btn" class="bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-transform hover:scale-110">
+            <i class="fa-solid fa-robot text-xl"></i>
+        </button>
+        <div id="ai-chat-box" class="hidden absolute bottom-16 right-0 w-80 sm:w-96 bg-white dark:bg-gray-800 rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 flex flex-col overflow-hidden transition-all">
+            <div class="bg-[#0b192c] text-white p-4 flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i class="fa-solid fa-robot text-blue-400"></i>
+                    <span class="font-bold text-sm">AI Marketing Assistant</span>
+                </div>
+                <button id="ai-close-btn" class="text-white hover:text-gray-300"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="ai-messages" class="p-4 h-72 overflow-y-auto space-y-3 text-xs bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200">
+                <div class="bg-blue-100 dark:bg-blue-950 p-3 rounded-xl rounded-tl-none max-w-[85%]">
+                    halo! saya asisten ai pt webdigital marketing. ada yang bisa dibantu terkait layanan website atau digital marketing kami?
+                </div>
+            </div>
+            <div class="p-3 bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 flex space-x-2">
+                <input type="text" id="ai-input" placeholder="tulis pertanyaan..." class="flex-1 bg-gray-100 dark:bg-gray-700 px-3 py-2 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <button id="ai-send-btn" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl text-xs transition"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
 
     <script>
         const translations = {
             id: { 
-                nav_home: "Beranda", nav_profile: "Profil", nav_services: "Layanan", nav_testi: "Testimoni", nav_contact: "Kontak", nav_cta: "Mulai Sekarang", 
-                hero_title_1: "Tingkatkan Kehadiran", hero_title_2: "Bisnis Anda", hero_desc: "Kami membantu merek tumbuh secara online dengan strategi cerdas.", hero_btn_1: "Lihat Layanan Kami", 
-                prof_title: "Profil Perusahaan", prof_t_1: "1. Tentang Perusahaan", prof_d_1: "PT WEB DIGITAL MARKETING ADALAH PERUSAHAAN YANG BERGERAK DI BIDANG TEKNOLOGI DIGITAL DAN PEMASARAN ONLINE.",
-                prof_t_2: "2. Visi", prof_d_2: "Menjadi perusahaan digital marketing terpercaya dan terdepan di Indonesia.",
-                prof_t_3: "3. Misi", prof_d_3: "Memberikan layanan digital marketing efektif, membantu klien meningkatkan penjualan, dan mengembangkan teknologi web modern.",
-                serv_title: "Layanan Utama Kami",
-                serv_1_t: "Jasa Kelola Medsos", serv_1_d: "Profesional management untuk platform media sosial bisnis Anda agar lebih menarik dan interaktif.",
-                serv_2_t: "Cerita Kita Publisher", serv_2_d: "Layanan penerbitan buku profesional, baik manual maupun digital, untuk mendokumentasikan karya Anda.",
-                serv_3_t: "Media Desa Online", serv_3_d: "Solusi platform digital modern untuk kebutuhan informasi dan sistem layanan desa secara online.",
-                testi_title: "Apa Kata Klien Kami", contact_title: "Hubungi Kami", footer_copy: "Hak Cipta Dilindungi." 
+                nav_home: "BERANDA", nav_profile: "TENTANG KAMI", nav_services: "LAYANAN", nav_ebooks: "PORTOFOLIO", nav_testi: "TESTIMONI", nav_contact: "KONTAK", nav_cta: "Hubungi Kami", 
+                hero_title_1: "SOLUSI DIGITAL UNTUK", hero_title_2: "BISNIS ANDA", hero_desc: "kami membantu anda membangun website profesional, meningkatkan branding, dan mengembangkan bisnis di era digital.", hero_btn_1: "OUR SERVICES", hero_btn_2: "HUBUNGI KAMI",
+                serv_title: "LAYANAN KAMI",
+                serv_1_t: "Pembuatan Website", serv_1_d: "kami membuat website profesional, responsif, dan sesuai kebutuhan bisnis anda.",
+                serv_2_t: "SEO Website", serv_2_d: "tingkatkan peringkat website anda di google dan dapatkan lebih banyak pengunjung.",
+                serv_3_t: "Digital Marketing", serv_3_d: "promosi bisnis anda lebih luas melalui strategi digital marketing yang efektif.",
+                serv_4_t: "Konten & Desain", serv_4_d: "menyediakan layanan desain grafis dan konten berkualitas untuk mendukung branding anda.",
+                stat_1: "Klien Puas", stat_2: "Website Selesai", stat_3: "Tahun Pengalaman", stat_4: "Support",
+                prof_title: "Profil Perusahaan", prof_t_1: "1. tentang perusahaan", prof_d_1: "pt web digital marketing adalah perusahaan yang bergerak di bidang teknologi digital dan pemasaran online yang berfokus pada pengembangan website, strategi pemasaran digital, serta solusi branding modern untuk membantu bisnis berkembang di era digital.",
+                prof_t_2: "2. visi", prof_d_2: "menjadi perusahaan digital marketing terpercaya dan terdepan di indonesia dalam memberikan solusi pemasaran berbasis teknologi.",
+                prof_t_3: "3. misi", prof_d_3: "memberikan layanan digital marketing yang efektif dan terukur, membantu klien meningkatkan penjualan, serta mengembangkan teknologi web modern.",
+                ebook_title: "Portofolio Ebook & Panduan", ebook_subtitle: "panduan praktis dan profesional untuk menguasai dunia digital dari nol hingga sukses.",
+                eb1_title: "panduan lengkap membuat website pakai blogger", eb1_desc: "untuk pemula, praktis, step by step sampai berdomain.",
+                eb2_title: "cara membuat toko online di blogspot", eb2_desc: "dari nol hingga siap jualan dengan desain modern.",
+                eb3_title: "buku panduan konten kreator untuk pemula", eb3_desc: "tips ngonten, dapatkan cuan, dari 0 sampai sukses.",
+                testi_title: "Apa Kata Klien Kami",
+                contact_title: "Hubungi Kami", wa_direct_btn: "HUBUNGI KAMI LANGSUNG VIA WHATSAPP", footer_copy: "hak cipta dilindungi." 
             },
             en: { 
-                nav_home: "Home", nav_profile: "Profile", nav_services: "Services", nav_testi: "Testimonials", nav_contact: "Contact", nav_cta: "Get Started", 
-                hero_title_1: "Elevate Your", hero_title_2: "Business Presence", hero_desc: "We help brands grow online with smart strategies.", hero_btn_1: "View Services",
-                prof_title: "Company Profile", prof_t_1: "1. About Company", prof_d_1: "PT WEB DIGITAL MARKETING IS A COMPANY OPERATING IN DIGITAL TECHNOLOGY AND ONLINE MARKETING.",
-                prof_t_2: "2. Vision", prof_d_2: "To become the most trusted digital marketing company in Indonesia.",
-                prof_t_3: "3. Mission", prof_d_3: "Provide effective digital marketing, increase client sales, and develop modern web technologies.",
-                serv_title: "Our Main Services",
-                serv_1_t: "Social Media Management", serv_1_d: "Professional management for your business social media platforms to be more engaging.",
-                serv_2_t: "Cerita Kita Publisher", serv_2_d: "Professional book publishing services, both manual and digital, to document your work.",
-                serv_3_t: "Village Info Platform", serv_3_d: "Modern digital platform solutions for village information and online service systems.",
-                testi_title: "What Clients Say", contact_title: "Contact Us", footer_copy: "All Rights Reserved." 
+                nav_home: "HOME", nav_profile: "ABOUT US", nav_services: "SERVICES", nav_ebooks: "PORTFOLIO", nav_testi: "TESTIMONIALS", nav_contact: "CONTACT", nav_cta: "Contact Us", 
+                hero_title_1: "DIGITAL SOLUTIONS FOR", hero_title_2: "YOUR BUSINESS", hero_desc: "we help you build professional websites, enhance branding, and grow your business in the digital era.", hero_btn_1: "OUR SERVICES", hero_btn_2: "CONTACT US",
+                serv_title: "OUR SERVICES",
+                serv_1_t: "Website Development", serv_1_d: "we build professional, responsive websites tailored to your business needs.",
+                serv_2_t: "Website SEO", serv_2_d: "improve your website rank on google and get more visitors.",
+                serv_3_t: "Digital Marketing", serv_3_d: "promote your business wider through effective digital marketing strategies.",
+                serv_4_t: "Content & Design", serv_4_d: "providing graphic design and quality content to support your branding.",
+                stat_1: "Happy Clients", stat_2: "Completed Websites", stat_3: "Years Experience", stat_4: "Support",
+                prof_title: "Company Profile", prof_t_1: "1. about company", prof_d_1: "pt web digital marketing is a company operating in digital technology and online marketing focusing on website development and digital strategies.",
+                prof_t_2: "2. vision", prof_d_2: "to become the most trusted and leading digital marketing company in indonesia.",
+                prof_t_3: "3. mission", prof_d_3: "provide effective digital marketing services, help clients increase sales, and develop modern web technologies.",
+                ebook_title: "Ebook Portfolio", ebook_subtitle: "practical and professional guides to master the digital world from scratch.",
+                eb1_title: "complete guide to creating a website using blogger", eb1_desc: "for beginners, practical, step by step.",
+                eb2_title: "how to create an online store on blogspot", eb2_desc: "from scratch to ready for sales.",
+                eb3_title: "content creator guide book for beginners", eb3_desc: "tiktok content tips, earn revenue.",
+                testi_title: "What Our Clients Say",
+                contact_title: "Contact Us", wa_direct_btn: "CONTACT US DIRECTLY VIA WHATSAPP", footer_copy: "all rights reserved." 
             },
             jv: { 
-                nav_home: "Beranda", nav_profile: "Profil", nav_services: "Layanan", nav_testi: "Testimoni", nav_contact: "Kontak", nav_cta: "Miwiti", 
-                hero_title_1: "Tingkataken Kawontenan", hero_title_2: "Bisnis Panjenengan", hero_desc: "Kula mbantu merek ngrembaka online mawi strategi pinter.", hero_btn_1: "Priksani Layanan",
-                prof_title: "Profil Perusahaan", prof_t_1: "1. Babagan Perusahaan", prof_d_1: "PT WEB DIGITAL MARKETING INGIH PUNIKA PERUSAHAAN ING BIDANG TEKNOLOGI DIGITAL LAN PEMASARAN ONLINE.",
-                prof_t_2: "2. Visi", prof_d_2: "Dados perusahaan digital marketing ingkang dipun pitados lan paling ngajeng ing Indonesia.",
-                prof_t_3: "3. Misi", prof_d_3: "Nyedhiyakaken layanan digital marketing efektif, mbantu klien nambah dodolan, lan ngrembakakaken teknologi web modern.",
-                serv_title: "Layanan Utama Kula",
-                serv_1_t: "Jasa Pengelola Medsos", serv_1_d: "Layanan profesional kagem ngelola media sosial bisnis panjenengan supaya luwih narik.",
-                serv_2_t: "Cerita Kita Publisher", serv_2_d: "Layanan penerbitan buku profesional, manual utawi digital, kagem nyimpen karya panjenengan.",
-                serv_3_t: "Platform Informasi Desa", serv_3_d: "Solusi platform digital modern kagem informasi lan sistem layanan desa online.",
-                testi_title: "Pangandikan Klien", contact_title: "Hubungi Kula", footer_copy: "Hak Cipta Dipun Lindhungi." 
+                nav_home: "BERANDA", nav_profile: "BABAGAN KULA", nav_services: "LAYANAN", nav_ebooks: "PORTOFOLIO", nav_testi: "TESTIMONI", nav_contact: "KONTAK", nav_cta: "Hubungi Kula", 
+                hero_title_1: "SOLUSI DIGITAL KAGEM", hero_title_2: "BISNIS PANJENENGAN", hero_desc: "kula mbantu panjenengan ndamel website profesional, nambahi branding, lan ngrembakakaken bisnis.", hero_btn_1: "OUR SERVICES", hero_btn_2: "HUBUNGI KULA",
+                serv_title: "LAYANAN KULA",
+                serv_1_t: "Ndamel Website", serv_1_d: "kula ndamel website profesional, responsif, lan pas kagem kebutuhan bisnis panjenengan.",
+                serv_2_t: "SEO Website", serv_2_d: "nambahi ranking website panjenengan ing google lan pikantuk pengunjung langkung kathah.",
+                serv_3_t: "Digital Marketing", serv_3_d: "promosi bisnis langkung wiyar kanthi strategi digital marketing ingkang efektif.",
+                serv_4_t: "Konten & Desain", serv_4_d: "nyedhiyakaken layanan desain grafis lan konten berkualitas kagem ndukung branding.",
+                stat_1: "Klien Puas", stat_2: "Website Rampung", stat_3: "Taun Pengalaman", stat_4: "Support",
+                prof_title: "Profil Perusahaan", prof_t_1: "1. babagan perusahaan", prof_d_1: "pt web digital marketing inggih punika perusahaan teknologi digital lan pemasaran online.",
+                prof_t_2: "2. visi", prof_d_2: "dados perusahaan digital marketing terpercaya lan terdepan ing indonesia.",
+                prof_t_3: "3. misi", prof_d_3: "nyedhiyakaken layanan digital marketing efektif lan ngrembakakaken teknologi modern.",
+                ebook_title: "Portofolio Ebook", ebook_subtitle: "panduan praktis lan profesional kagem nguwasani dunia digital.",
+                eb1_title: "panduan lengkap ndamel website nganggo blogger", eb1_desc: "kanggo pemula, praktis, step by step.",
+                eb2_title: "cara ndamel toko online ing blogspot", eb2_desc: "saking nol ngantos siap dodolan.",
+                eb3_title: "buku panduan konten kreator kagem pemula", eb3_desc: "tips ngonten, pikantuk cuan.",
+                testi_title: "Piterangan Klien",
+                contact_title: "Hubungi Kula", wa_direct_btn: "HUBUNGI KULA LANGSUNG VIA WHATSAPP", footer_copy: "hak cipta dipun lindhungi." 
             }
         };
 
@@ -214,9 +436,46 @@
             const lang = e.target.value;
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
-                if (translations[lang] && translations[lang][key]) el.innerText = translations[lang][key];
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerText = translations[lang][key];
+                }
             });
         });
+
+        // AI Chatbot
+        const aiToggleBtn = document.getElementById('ai-toggle-btn');
+        const aiChatBox = document.getElementById('ai-chat-box');
+        const aiCloseBtn = document.getElementById('ai-close-btn');
+        const aiSendBtn = document.getElementById('ai-send-btn');
+        const aiInput = document.getElementById('ai-input');
+        const aiMessages = document.getElementById('ai-messages');
+
+        aiToggleBtn.addEventListener('click', () => aiChatBox.classList.toggle('hidden'));
+        aiCloseBtn.addEventListener('click', () => aiChatBox.classList.add('hidden'));
+
+        async function handleSendMessage() {
+            const text = aiInput.value.trim();
+            if(!text) return;
+
+            aiMessages.innerHTML += `<div class="bg-gray-200 dark:bg-gray-700 p-2.5 rounded-xl rounded-tr-none ml-auto max-w-[85%]" style="word-break: break-word;">${text}</div>`;
+            aiInput.value = '';
+            aiMessages.scrollTop = aiMessages.scrollHeight;
+
+            setTimeout(() => {
+                let reply = "terima kasih atas pertanyaannya. silakan hubungi whatsapp resmi kami di 08551236277 atau email adminwebdigitalmarketing@gmail.com untuk konsultasi!";
+                const lower = text.toLowerCase();
+                if(lower.includes('harga') || lower.includes('biaya')) {
+                    reply = "biaya layanan kami sangat kompetitif dan disesuaikan dengan kebutuhan proyek anda. silakan hubungi admin via whatsapp.";
+                } else if(lower.includes('alamat')) {
+                    reply = "kantor kami berlokasi di jalan kaliurang km 10, sinduharjo, ngaglik, sleman, yogyakarta.";
+                }
+                aiMessages.innerHTML += `<div class="bg-blue-100 dark:bg-blue-950 p-2.5 rounded-xl rounded-tl-none max-w-[85%]" style="word-break: break-word;">${reply}</div>`;
+                aiMessages.scrollTop = aiMessages.scrollHeight;
+            }, 600);
+        }
+
+        aiSendBtn.addEventListener('click', handleSendMessage);
+        aiInput.addEventListener('keypress', (e) => { if(e.key === 'Enter') handleSendMessage(); });
     </script>
 </body>
 </html>
