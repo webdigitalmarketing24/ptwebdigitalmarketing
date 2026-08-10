@@ -54,8 +54,57 @@
     <header class="sticky top-0 bg-[#0b192c]/95 backdrop-blur-md shadow-lg z-50 border-b border-blue-900/40 text-white" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <a href="#home" class="flex items-center space-x-3">
-                    <img src="https://i.ibb.co.com/4g6Hq5Q/ChatGPT-Image-8-Mei-2026-13-46-42-removebg-preview.png" alt="PT WEBDIGITAL MARKETING Logo" class="h-10 sm:h-12 w-auto object-contain" onerror="this.src='https://placehold.co/150x50/1e3a8a/ffffff?text=WDM'">
+                <a href="#home" class="flex items-center group py-2" aria-label="PT Webdigital Marketing Home">
+                    <!-- Crisp Gold & Silver WDM Metallic Vector Logo -->
+                    <svg class="h-12 sm:h-14 w-auto drop-shadow-md transition-transform duration-300 group-hover:scale-105" viewBox="0 0 450 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- Gold Metallic Gradient -->
+                            <linearGradient id="goldMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#9A7426" />
+                                <stop offset="25%" stop-color="#E1BA6D" />
+                                <stop offset="50%" stop-color="#FFF3A8" />
+                                <stop offset="75%" stop-color="#C59A3F" />
+                                <stop offset="100%" stop-color="#7B5B1B" />
+                            </linearGradient>
+                            <!-- Silver Metallic Gradient -->
+                            <linearGradient id="silverMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#4A4A4A" />
+                                <stop offset="25%" stop-color="#A6A6A6" />
+                                <stop offset="50%" stop-color="#FFFFFF" />
+                                <stop offset="75%" stop-color="#8C8C8C" />
+                                <stop offset="100%" stop-color="#333333" />
+                            </linearGradient>
+                            <!-- Drop Shadow for 3D depth -->
+                            <filter id="shadow3d" x="-10%" y="-10%" width="130%" height="130%">
+                                <feDropShadow dx="2" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity="0.6"/>
+                            </filter>
+                        </defs>
+                        
+                        <!-- WDM Interlocked Monogram -->
+                        <g filter="url(#shadow3d)">
+                            <!-- W (Gold Metallic) -->
+                            <path d="M 95 20 L 122 88 L 140 38 L 158 88 L 185 20 L 163 20 L 149 63 L 136 28 L 124 28 L 111 63 L 97 20 Z" fill="url(#goldMetallic)" stroke="#594010" stroke-width="0.8"/>
+                            
+                            <!-- D (Gold Loop - Overlapping Center) -->
+                            <path d="M 175 10 C 225 10 250 35 240 58 C 230 80 200 95 160 95 L 202 81 C 230 81 245 68 249 53 C 253 38 238 22 195 22 L 175 10 Z" fill="url(#goldMetallic)" stroke="#594010" stroke-width="0.8"/>
+                            <path d="M 165 72 L 205 72 C 225 72 238 62 240 52 L 210 52 C 195 52 180 62 165 72 Z" fill="url(#goldMetallic)"/>
+
+                            <!-- M (Silver Metallic) -->
+                            <path d="M 215 25 L 245 88 L 270 42 L 295 88 L 325 25 L 303 25 L 282 68 L 268 35 L 252 35 L 238 68 L 217 25 Z" fill="url(#silverMetallic)" stroke="#222222" stroke-width="0.8"/>
+                        </g>
+
+                        <!-- Brand Title: PT WEB DIGITAL MARKETING -->
+                        <text x="225" y="112" text-anchor="middle" font-family="'Inter', 'Arial Black', sans-serif" font-weight="900" font-size="21" letter-spacing="1.5" fill="url(#silverMetallic)" filter="url(#shadow3d)">
+                            PT WEB DIGITAL <tspan fill="url(#goldMetallic)">MARKETING</tspan>
+                        </text>
+
+                        <!-- Tagline & Lines: DIGITAL SOLUTION FOR GROWTH -->
+                        <line x1="45" y1="125" x2="115" y2="125" stroke="url(#goldMetallic)" stroke-width="1.5"/>
+                        <text x="225" y="128" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="9.5" letter-spacing="2" fill="url(#goldMetallic)">
+                            DIGITAL SOLUTION FOR GROWTH
+                        </text>
+                        <line x1="335" y1="125" x2="405" y2="125" stroke="url(#goldMetallic)" stroke-width="1.5"/>
+                    </svg>
                 </a>
                 <nav class="hidden lg:flex space-x-8 text-sm font-medium">
                     <a href="#home" class="hover:text-blue-400 transition" data-i18n="nav_home">BERANDA</a>
@@ -446,6 +495,32 @@
                     </div>
 
                 </div>
+
+                <!-- Promo Ebook Paket 100RB Banner -->
+                <div class="mt-16 bg-gradient-to-r from-amber-500 via-orange-600 to-red-600 rounded-3xl p-8 sm:p-10 text-white shadow-2xl relative overflow-hidden border-2 border-yellow-300/40">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+                    <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                        <div class="space-y-2">
+                            <div class="inline-flex items-center space-x-2 bg-yellow-300 text-slate-950 font-black text-xs px-3.5 py-1.5 rounded-full uppercase tracking-widest shadow-md">
+                                <i class="fa-solid fa-fire text-red-600"></i>
+                                <span>PROMO SPESIAL TERBATAS</span>
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white leading-snug">
+                                PROMO EBOOK PAKET <span class="text-yellow-300 underline underline-offset-4 decoration-2">CUMA 100RB</span>
+                            </h3>
+                            <p class="text-xs sm:text-sm text-amber-100 max-w-2xl leading-relaxed">
+                                Dapatkan akses seluruh koleksi Ebook & Panduan Digital Marketing, Website, serta Konten Kreator terlengkap dengan harga promo super hemat!
+                            </p>
+                        </div>
+                        <div class="shrink-0 w-full md:w-auto">
+                            <a href="https://adminwebdigitalmarketing-eng.github.io/EBOOK/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center space-x-3 bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-black text-sm px-8 py-4 rounded-2xl shadow-xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl active:translate-y-0 group">
+                                <span class="uppercase tracking-wide">KLIK DI SINI UNTUK DETAIL PROMO</span>
+                                <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
 
@@ -502,6 +577,37 @@
     </main>
 
     <footer class="py-8 text-center bg-[#0b192c] text-white text-xs border-t border-gray-800">
+        <div class="flex justify-center items-center mb-4">
+            <!-- Footer Logo Version -->
+            <svg class="h-10 w-auto opacity-90" viewBox="0 0 450 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <use href="#navbar"/>
+                <defs>
+                    <linearGradient id="goldMetallicF" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#E1BA6D" />
+                        <stop offset="50%" stop-color="#FFF3A8" />
+                        <stop offset="100%" stop-color="#C59A3F" />
+                    </linearGradient>
+                    <linearGradient id="silverMetallicF" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#A6A6A6" />
+                        <stop offset="50%" stop-color="#FFFFFF" />
+                        <stop offset="100%" stop-color="#8C8C8C" />
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path d="M 95 20 L 122 88 L 140 38 L 158 88 L 185 20 L 163 20 L 149 63 L 136 28 L 124 28 L 111 63 L 97 20 Z" fill="url(#goldMetallicF)"/>
+                    <path d="M 175 10 C 225 10 250 35 240 58 C 230 80 200 95 160 95 L 202 81 C 230 81 245 68 249 53 C 253 38 238 22 195 22 L 175 10 Z" fill="url(#goldMetallicF)"/>
+                    <path d="M 215 25 L 245 88 L 270 42 L 295 88 L 325 25 L 303 25 L 282 68 L 268 35 L 252 35 L 238 68 L 217 25 Z" fill="url(#silverMetallicF)"/>
+                </g>
+                <text x="225" y="112" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="900" font-size="21" letter-spacing="1.5" fill="url(#silverMetallicF)">
+                    PT WEB DIGITAL <tspan fill="url(#goldMetallicF)">MARKETING</tspan>
+                </text>
+                <line x1="45" y1="125" x2="115" y2="125" stroke="url(#goldMetallicF)" stroke-width="1.5"/>
+                <text x="225" y="128" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="9.5" letter-spacing="2" fill="url(#goldMetallicF)">
+                    DIGITAL SOLUTION FOR GROWTH
+                </text>
+                <line x1="335" y1="125" x2="405" y2="125" stroke="url(#goldMetallicF)" stroke-width="1.5"/>
+            </svg>
+        </div>
         <div class="flex justify-center space-x-6 mb-4">
             <a href="https://www.instagram.com/ptwebdigitalmarketing/" target="_blank" class="text-gray-300 hover:text-blue-400 transition text-base"><i class="fa-brands fa-instagram"></i></a>
             <a href="https://www.facebook.com/ptwebdigitalmarketing/" target="_blank" class="text-gray-300 hover:text-blue-400 transition text-base"><i class="fa-brands fa-facebook"></i></a>
